@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-05T02:46:12.529Z",
+  "updatedAt": "2026-12-05T11:33:12.865Z",
   "items": [
-    {
-      "lang": "pt",
-      "title": "Após ameaça a jornalista, São Paulo repudia ação de Rafinha",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzctZEVRU2N0cXY1aEV6NDk4d25lZDVyN3BmaDVVRkJERm1rRmJSczY4YS1lRVV6d2FKRmJPazE4dmsxejFObk10UnhxX0V3cVZUWUN5aGhSa0JWbjlkWHdxb2QxaFhYa2twRm16eTlPSjNoWmNreGMxY0wxUGdKV1piSUJpc1BjQ1BvOXdNUmxBZ0NxM2tGWVFpVFZZTjF4ZEE?oc=5",
-      "source": "SBT News",
-      "date": "2026-12-04T23:13:05.000Z"
-    },
-    {
-      "lang": "pt",
-      "title": "Futuro presidente do São Paulo tem preferidos para o futebol",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rWGs2R0M5dndKWEZrS0dlbzladnZVeFk2MElyZWtVNXM5bWxpdUJXVk1BZkQyWUJ3RTBTYWc0bTFjcHI4eXJpTC1tbUI4SWpsVzdYZkQ3Ry1ZaEYzWnB1TjJ1XzBQVFNoQlFSN0FKZnNsVkZE?oc=5",
-      "source": "tmc.com.br",
-      "date": "2026-12-04T21:37:52.000Z"
-    },
-    {
-      "lang": "pt",
-      "title": "Brasileirão 2026: Flamengo assume liderança da Era Pontos Corridos",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pc3lKRk9BQVN3QUFyV3dyZ1hDOWZNR19JMy1vdlkyZTRtSUk5MVZDY3Q5RXN6NE9hbXE3LXo0Z25EZUZyeHNWRng4RjVNNk5pa3l2cDVvSFQ4RzRQbml3bEZuSVBianBMaW95WGx2YTZDX1dORHN0eHV3?oc=5",
-      "source": "Portal ABC do ABC",
-      "date": "2026-12-04T21:30:46.000Z"
-    },
     {
       "lang": "pt",
       "title": "Rafinha ameaça agredir jornalista após notícia sobre lesão de Buta no São Paulo",
@@ -32,8 +11,8 @@
     {
       "lang": "pt",
       "title": "São Paulo adia definição de Lucas Moura e Artur",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjdvZUVJODcxV1Z2bTFZQVg3U3BJcUZlcWswMi1jNnBBNkhwcGJJNkVkZ19TNjJHVUxlM0t0MFBSYnQ4R3cxbHFETzdpOGZKU3UyTldGdWN5ekVSaVBJRWszWVl6d2N0X3hNaDd2Z2pNMXdSZWZCellYWm05Ui1IX2V4eW9FWjZHMDVZcTUwWlBUYlBHT0ZTc25EcmVQekhYYm9ZY2JvY25BRktrVEgw?oc=5",
-      "source": "Tribuna do Sertão",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXp1ZGpCMk94THR3RUpkLThUODNMLTdRMDVqVHVkVnhzYTBrWlI2aFBkWFJnM2kzbTlGRDhqdkhMSlFzVVhDZzFEX2RRemdid1VJMFFldHg4T2tDay1vSG1tMDlNVk1Cc01QX0tLazJPT1lfWHliQjNxZ0U0dnRsZ19FVFB1UjYzVm5uMmVMRFc0Zw?oc=5",
+      "source": "CartaCapital",
       "date": "2026-12-04T20:28:00.000Z"
     },
     {
@@ -59,17 +38,17 @@
     },
     {
       "lang": "pt",
-      "title": "Brasileirão: confira todos os classificados para a Sul-Americana",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVdkcThGN0ZET29OZTgzTlg0TkFGaDVVNW1pQV9lUjJJNEtnak5mbnNIMkI1MWdOQ2JxdGtobl91Rm9zQk0zUGUxc3k3VjZxNjVMXzVyLTQ4ckx3VXBLdDBxR29ZczNlMDVkNWRDRHN0WnJLRkxzZDJVNGpOTHVZOHIteWVHZENQcFVLSXF3UE9VVmxUM0NQTU5GN0hlUTA?oc=5",
-      "source": "VEJA",
-      "date": "2026-12-03T11:32:00.000Z"
-    },
-    {
-      "lang": "pt",
       "title": "São Paulo fecha 2026 com decisões sobre elenco, gestão e finanças",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1J2azNrZGY4QmcxV3NuOGpKSnZSWko3MlpYYUpGWF9BQXJMTmYySkxuaVFZTUVRcmxYYzVUZ0Jubm85bnh5cEJvel8wcU5BN3doVVcxWHZhdUZyWVJsRktpc0tDRV9XRy15dDhmWm9GUDNyVjNzd0phLXBIanlWRC1NejY2ZG9YSHVqa21jNWVscXFnM0hieW1WazNGRkJEcm5BOWxVZGs?oc=5",
       "source": "São Paulo Digital",
       "date": "2026-12-03T10:30:00.000Z"
+    },
+    {
+      "lang": "pt",
+      "title": "Rafael desabafa sobre crise no São Paulo: “O clube não merece esse cenário”",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0pnaWtvSG01aHBvRGZrSnlxLVN1djB2QUhuN0VrdDdNSlJ3RUN1UTFmS0J6UGRYZ2ZqRmZkM194N292dWFRWnMtMmI3dVFhdkpSbEdXcG5mT29HLUtTa3NiUnJOSUoyME1wNWV3bkJvck4tckE4bm5FME03dzV4MUp6dERfS2k2NWYzbGVnMFItSi1vd05ZTURXWmtHemNrMTd0YzdueGtqNDhfSng0SFlyVQ?oc=5",
+      "source": "São Paulo Digital",
+      "date": "2026-12-03T03:07:00.000Z"
     },
     {
       "lang": "en",
@@ -115,6 +94,20 @@
     },
     {
       "lang": "pt",
+      "title": "VISITA NA BARRA FUNDA! 🔴⚪⚫ Campeão da Copa do Brasil de 2023 e da Supercopa Rei 2024 pelo São Paulo, Wellington Rato esteve no CT da Barra Funda na última segunda-feira (30).",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yNzFKTXRMdFcxWWF4cWNOLVRMTkVzT3ExY1Y3eEl5ZktkTGFUMVNKSGV5Yk5TV1ktendvdDYtb2dkbWhENENtY1k0eUdEUHFXdFE?oc=5",
+      "source": "Instagram",
+      "date": "2026-12-01T18:00:30.000Z"
+    },
+    {
+      "lang": "pt",
+      "title": "Vinicius de Medeiros desiste e abre caminho para Marcelo Portugal Gouvêa ser o novo presidente do São Paulo",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc1NvZ25vVFhzc0d4RGswRVhLN1pQR3lycUFSeVRFcnZPSndrMzJxQkZUSFA5X1BJZXZ3NEpFcXNob1pRanlpcEtxamozSWZOOHRTclplM3NjV19WLTlreFpQeGhWU1o5QlQ4cVI3MXFQdTdHV2ktbVpqeWowck9WcHZTS2ZidlZYLUJzQVNQYjB4R1RPeERtVkxxRENpNnV4ZEhxaE9JdXp4TEJMY09VTWNBZ3VDVkhFc2VWUndJX1Y2QjRUc1BLMmNrOXJSaW9MazI3UkEtTXg?oc=5",
+      "source": "Folha de S.Paulo",
+      "date": "2026-11-30T18:38:00.000Z"
+    },
+    {
+      "lang": "pt",
       "title": "A homenagem do São Paulo aos uruguaios que marcaram sua história ganhou repercussão fora do Brasil! 🔴⚪⚫🇺🇾 Lançada no sábado (28), a camisa Alma Celeste foi destaque no Montevideo Portal, que relembrou a ligação do Tricolor com o futebol urugu",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2OVd4SExUUkVKTEJEWTRzRjZaTTZQLWQwa00ycFhyNGcyczB5ejUtdjFpb0tfNml2Yjk3Q0V6OV95V1ZaeFd6RmdoSC14MHlGRGc?oc=5",
       "source": "Instagram",
@@ -126,13 +119,6 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjBXbzViTFdCdzJHM1Nkd0hQZFZDNDJXZ012NlpHT0ZYWWlOMVVuYkd3Q3NtQzZpVmpWd3dIU293cWJGZV9GUGo4YVdKVXNOQnRRcDdQelpsQzhzUnFVQ3JJUXpzTW5UZXluVm5mU0NET1oyc1ZOV1Q3M0k2a28xZjB5YUZtOHRDaDBpRHVXNTQxc0xtdVJPUGxIYw?oc=5",
       "source": "Yahoo Sports",
       "date": "2026-11-28T19:20:00.000Z"
-    },
-    {
-      "lang": "pt",
-      "title": "Sub-14 vence o Santos no primeiro jogo da final do Paulista, em Cotia",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVhobXEtcjlVSHpwamZCWW90VnQ5cTJFZm4yaExETkZ2YVZvcnVuclVmQmtENTVHdW15NmU2WDZLVTc4b0Y0cU9sOTdVWExvdWlubUVyYkdiZWowMzZNbnR4UjVZQjV1NUx2NVlSMDRkNE1NVG9oTEVqY2tvdHdzeWR0SUhWTUFMSmoyenBZMHVHdHlCVnRSamhCREM?oc=5",
-      "source": "Home - SPFC",
-      "date": "2026-11-28T19:19:00.000Z"
     },
     {
       "lang": "en",
@@ -168,6 +154,13 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONFRjaG5KWXQ1d2lHT1hPSElSRU9panFWOXc0OUhGcFVJc3VmSk1JUEF2d2V6SF9TMkt3N1hXSlEtZkh6ZDBBRGdVTGNaVjF4VVVLSzFBSENXNnJkX1JBT2lLSWZDbnljaTdvNnU2bzFkSDdUY1hGeHRQTUxhWGxxZkRwTWpSS2M?oc=5",
       "source": "Yahoo Sports",
       "date": "2026-11-11T08:00:00.000Z"
+    },
+    {
+      "lang": "pt",
+      "title": "No MorumBIS, São Paulo vence o Vasco pelo Brasileirão",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcGlDWUhsMDUxNlNuLW4wWkMtbWJNYUNUYTFFanl0dmlBcXpqenN1NmhhN2M3WFdKQ1hNeW9UZzV1SXJaUmQ1UEJPWGl1OTVMUXYwZWh3UGctemMyTnhQYkdWdEJBekhLWHY4dXpxc0lGY0pBZ1EtRzFhYWhXSUNoNDBPMVozcDQ?oc=5",
+      "source": "Home - SPFC",
+      "date": "2026-10-17T07:00:00.000Z"
     },
     {
       "lang": "en",
