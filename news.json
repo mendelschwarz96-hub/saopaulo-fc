@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T03:52:30.487Z",
+  "updatedAt": "2026-12-20T11:43:09.824Z",
   "items": [
+    {
+      "lang": "en",
+      "title": "São Paulo FC U20",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHA3bGEzSzUzNURJeVp2SS1TTDV3blN5dThwa2thVzNBZTM3SEVqYVZteC1BRU5WTnloS2tPOGNaMkx1MGV2YWhfcU5hbWQ2Q2pST0tQZDctVW9HbFltamp4WklleFZPd29RVEhiOHA2aXB3d2p6NzgzVzRJeWpubHB6ZUZPMDg?oc=5",
+      "source": "Transfermarkt",
+      "date": "2026-12-20T01:42:14.000Z"
+    },
+    {
+      "lang": "en",
+      "title": "São Paulo FC U20 - Schedule 17/18 (Detailed view)",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHBMUFhiQ1VFUDB2akxFMmdDYTcxdzBrWkRkMmY2TWpkTnZPV3IxYUE3aXhGbURMcldBS1FGN2hmd0tPVDhyTWpZZDA0YzNhOHlZbmd2NTZ4VkRqZF80TFIyZXdBRlU4YUtDUWlYYUxBdFFKd0UwcS1scmVPbWtNTEpzMTl5OGpCelEyU1IyTERYUzhxaFE?oc=5",
+      "source": "Transfermarkt",
+      "date": "2026-12-20T00:20:39.000Z"
+    },
     {
       "lang": "pt",
       "title": "Veja a tabela completa do São Paulo no Campeonato Brasileiro de 2027",
@@ -38,20 +52,6 @@
     },
     {
       "lang": "pt",
-      "title": "Marcelo Portugal dá primeiro passo para mudar as finanças do São Paulo; veja o plano para 2027",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNNTRsWkEyMl9wUEU3WHVuMlZYelpuU2hFMG8taHc2YnBsTmo0aDdiOFFuSUhOV2FQZlJv?oc=5",
-      "source": "Howl.link",
-      "date": "2026-12-19T14:30:59.000Z"
-    },
-    {
-      "lang": "pt",
-      "title": "São Paulo vive crise na defesa e mira campeão da Série B para reforçar elenco",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1Bib3hhZlJhU2lJelRxcHM4VXJrUWxpUjJMY1FtMFBrT2NfRzJVVE56OG5TcFI5VXdhY3kwS2RJc1BOb2RfTktRX2hGQU44UDNmbjA0b3h1YkowbGhTX3dEOThqc29mWUtwZnBVNmtrck8yR05xOE1FNHl6a3FuRXZjOG5yZ2x5WnhFNEFuSzZLVWJ3N3pYQzFpQUtDZ2ZaT212TUJ4ZWdYT1pCaEdSOWxFcTdGcWJIQWtWYVl3MEdOVDVxSVZpWjFFMUNUZw?oc=5",
-      "source": "A Tribuna",
-      "date": "2026-12-19T11:47:00.000Z"
-    },
-    {
-      "lang": "pt",
       "title": "Quando o mundo era vermelho, branco e preto pela terceira vez 🇾🇪🏆🏆🏆 Fonte: Arquivo Histórico do São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIOF9FVE5NLTN3a1NteldvTWtDOHoySURhTXoxVUFUVE85dDRfajQtRDdBTC1NUm5aVXRBNTJDUzM5ZGZIY2hLWG9tQ1FGcDVZZkE?oc=5",
       "source": "Instagram",
@@ -77,6 +77,13 @@
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSUpHa0xwMVZrTHhqRmtSWnVjYndncUE2YU1IaU0tWFVUVnhnakdvN3ZEbWhWbFR6OGxhdV9HN21aWEExNkZRdEozb1FSWVFsNXB5OFdHT05VbzRaekJFZTNHa2pOTmdHQkxfNmI1VTNZdDFmQUU5YWt1a2RncHVRQVk4dk8wZVdIT2RpdmczMFIzRi14WXUzdlRnMC1oVVFoUXhBbk5SeUxUU1N1cmFGRko1czBUYUFhNjJCUG03RmFESVlQNWIzNlZ4S09ocnVvWGJRVlRsZHFsY25IaWprQnJuSzdMd1JBWm5vbg?oc=5",
       "source": "Transfermarkt",
       "date": "2026-12-18T12:26:35.000Z"
+    },
+    {
+      "lang": "pt",
+      "title": "São Paulo escolhe Rafael Guanaes para chefiar sua reestruturação tática",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNEc4ZWtwdDN2cS1rU0xLSFN5Q0pPUVp0U0U5dUpWMFFsZDhWdXZ6MkJGSEd4X185SThoTjBNTVB6b1BSVS05bVMyR1ZlNldEZDZkUWFEZ1NOVmN6SzVrZDJSWTRLQ1VBLTZ4b0ViOG8yWWJSdm9RQjl0TlNpT1VNcVhKb2ZXWWZyc3gxOThyU3FNZ1VwdDFzSkhKcGMtM21KNklnck55LWJBNnpQRzFWUVY4dnZNZjAxT0NWUHFWQzZYQ2o4Ui1YdVdGSG1WSmJIclQ0QUdLQWjSAecBQVVfeXFMTi1xV2dTZFBfaThGTXRuNHQyQTdiOEZhU05TSnhqQkVRb2lZUWZWZzZGbUM4Y2tLR2ZrdmU5S0NPeUloNVI0cW5pWlZHVTBrSlNzRVdpeGFFd2pZR0IyNkFxMlFPUG1QdWVaZ2F1RkJHRGJmbGNqU0d4WTBCOXp1LXpFbVpTM2gtaFlHSmxOUzRXTkhaVEFGdmk4SnR0bVowWF9ROGNubEliT1pZUDNyaDVLd2FBSHVFSHkybEJYTWRQVV9HbUtjQk03U28zbi10TXRCOS1jRnl4YW1Udkg3MFdIdm11dnNZ?oc=5",
+      "source": "ge",
+      "date": "2026-12-18T00:33:41.000Z"
     },
     {
       "lang": "pt",
@@ -107,11 +114,11 @@
       "date": "2026-12-16T18:30:00.000Z"
     },
     {
-      "lang": "en",
-      "title": "São Paulo FC (AP)",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzJGQXkzc2YyQi1wY0RRR0VySGJlTWpTSVRWbVR6WEJFRzJCdVQ0cnBtcGN5c2tRNHZjbkxFMDY4WGd6UkJydVJZNWM3d2RnSWR1Slh1RDFhTk5FQjB0OV9qWVZjX1d5QVVqWTFmVjhiSTNJb2dtUW9DMHBhT3RBN3VDN2hwOGVGSTV1SmRzQ1J4bXA1UDJN?oc=5",
-      "source": "Transfermarkt",
-      "date": "2026-12-15T19:17:14.000Z"
+      "lang": "pt",
+      "title": "São Paulo negocia renovação de Lucas Moura com corte salarial de 50%",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXdoTnpuWW1PSS0xZ3hmcDNIWjQtQmFVdnIxUFhJeXdrV2pJZWxUeEtXd1ViTU5PbmFTT1VqRTE1enhJUDJfdDdNdGNQNUZ6RUdkc1NYcW5BVFJVd0xaMGxNX1ZFVDlISi1aZlpnbGNKbU5EY1JPZWExTHVwSS1Mc1lYSHNVc2FxRmp5OGFmTEJFa01ncWhnY3c5U2JDRTQzdTQwS1NFN1NRV19N?oc=5",
+      "source": "São Paulo Digital",
+      "date": "2026-12-15T03:03:00.000Z"
     },
     {
       "lang": "en",
@@ -119,13 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zZWFDRDFMbWMtd0liUnBPYnB0WTdtTEdpZmxoRFRkRDR1QjFabWgtX2x1MXZNN0E0Q29LLXBROGhNMHNTNm0xT25XQkE3QklK?oc=5",
       "source": "懂球帝",
       "date": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "lang": "en",
-      "title": "São Paulo FC Women vs Palmeiras Women live stream",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10WWRJcThjZlZLSkpIVVBLVjF6djlhWEVuS0xBS3pnNG9DR1VRWkluNFdkS0ZLMENXNnczekZ3WlJXTDBfMW9UM2xVOEZlaUZw?oc=5",
-      "source": "懂球帝",
-      "date": "2026-12-10T22:00:00.000Z"
     },
     {
       "lang": "pt",
